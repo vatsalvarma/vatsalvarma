@@ -42,6 +42,7 @@ WORKS:
       <br>
       for more links explore repo's.
 
+![](https://github-readme-stats.shion.dev/api/top-langs/?username=vatsalvarma&theme=dark&hide_border=false&include_all_commits=true&count_private=true&layout=compact)
 
 ## 👀 Profile Visitors
 
