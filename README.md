@@ -20,7 +20,7 @@ WORKS:
       (live web-art)<br>
       visit: -> https://vatsalvarma.github.io/Theme-switch-GSAP/ <br>
       (live web-art)<br>
-      visit: -> https://vatsalvarma.github.io/The-Sole-Store/ <br>
+      visit: -> https://github.com/vatsalvarma/Scrl-Animation <br>
 
 ## 🎮 Project Showcase
 ![ezgif-37621bfdf11325a0](https://github.com/user-attachments/assets/e19e5274-06bd-477f-be9c-83966f6ded03)
