@@ -28,7 +28,7 @@ WORKS:
       visit: -> https://vatsalvarma.github.io/Cafe-listing-test-/ <br>
       (REALSATE-360-wakthrough) <br>
       visit: -> https://vatsalvarma.github.io/3D-360-tour-view/ <br>
-      (game-store) <br>
+      (Scroll-Animations) <br>
       visit: -> https://vatsalvarma.github.io/Prbxx-showcase/ <br>
       (Hand-Gesture)<br>
       visit: -> https://vatsalvarma.github.io/Hand-Gesture/ <br>
