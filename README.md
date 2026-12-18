@@ -14,7 +14,7 @@ WORKS:
        visit: -> https://vatsalvarma.github.io/Araku/ <br>
        visit: -> https://vatsalvarma.github.io/Shake-gulp2.0/ <br>
        visit: -> https://vatsalvarma.github.io/Dhimsaa-Delite/ <br>
-      ⚠️visit web-art only if u have a high-speed internet give time 1-2min for site to load then play the music and Enjoy.<br>
+      ⚠️visit only if u have a high-speed internet give time 1-2min for site to load.<br>
       (live web-art)<br>
       visit: -> https://vatsalvarma.github.io/CoffeePacket-Animation/ <br>
       (live web-art)<br>
