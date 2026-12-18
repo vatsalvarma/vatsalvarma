@@ -29,7 +29,7 @@ WORKS:
       (REALSATE-360-wakthrough) <br>
       visit: -> https://vatsalvarma.github.io/3D-360-tour-view/ <br>
       (game-store) <br>
-      visit: -> https://vatsalvarma.github.io/v-gamestore/ <br>
+      visit: -> https://vatsalvarma.github.io/Prbxx-showcase/ <br>
       (Hand-Gesture)<br>
       visit: -> https://vatsalvarma.github.io/Hand-Gesture/ <br>
       portfolio:<br>
