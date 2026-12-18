@@ -25,6 +25,7 @@ WORKS:
 ## 🎮 Project Showcase
 ![ezgif-37621bfdf11325a0](https://github.com/user-attachments/assets/e19e5274-06bd-477f-be9c-83966f6ded03)
       ((cafe)property listing website) <br>
+      visit: -> https://vatsalvarma.github.io/Plot-Mapping-try-/ <br>
       visit: -> https://vatsalvarma.github.io/Cafe-listing-test-/ <br>
       (REALSATE-360-wakthrough) <br>
       visit: -> https://vatsalvarma.github.io/3D-360-tour-view/ <br>
