@@ -24,14 +24,14 @@ WORKS:
 
 ## 🎮 Project Showcase
 ![ezgif-37621bfdf11325a0](https://github.com/user-attachments/assets/e19e5274-06bd-477f-be9c-83966f6ded03)
-      (E-commerce website) <br>
-      visit: -> https://vatsalvarma.github.io/v-ecom.github.io/ <br>
-      (job-portal)<br>
-      visit: -> https://vatsalvarma.github.io/v-jobportal/ <br>
+      ((cafe)property listing website) <br>
+      visit: -> https://vatsalvarma.github.io/Cafe-listing-test-/ <br>
+      (REALSATE-360-wakthrough) <br>
+      visit: -> https://vatsalvarma.github.io/3D-360-tour-view/ <br>
       (game-store) <br>
       visit: -> https://vatsalvarma.github.io/v-gamestore/ <br>
-      (companysite/portfolio)<br>
-      visit: -> https://vatsalvarma.github.io/DataScience-portfolio/ <br>
+      (Hand-Gesture)<br>
+      visit: -> https://vatsalvarma.github.io/Hand-Gesture/ <br>
       portfolio:<br>
       visit:-> https://vatsalvarma.github.io/v.github.io/ <br>
       visit: -> https://vatsalvarma.github.io/Web-Developer.portfolio/ <br>
