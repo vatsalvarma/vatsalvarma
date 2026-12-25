@@ -23,7 +23,7 @@ WORKS:
       visit: -> https://github.com/vatsalvarma/Scrl-Animation <br>
 
 ## 🎮 Project Showcase
-![ezgif-37621bfdf11325a0](https://github.com/user-attachments/assets/e19e5274-06bd-477f-be9c-83966f6ded03)
+ ![ezgif com-optimize](https://github.com/user-attachments/assets/f7290d46-acd2-4e99-bba6-db52b19e34ba)
       ((cafe)property listing website) <br>
       visit: -> https://vatsalvarma.github.io/Plot-Mapping-try-/ <br>
       visit: -> https://vatsalvarma.github.io/Cafe-listing-test-/ <br>
@@ -36,8 +36,6 @@ WORKS:
       portfolio:<br>
       visit:-> https://vatsalvarma.github.io/v.github.io/ <br>
       visit: -> https://vatsalvarma.github.io/Web-Developer.portfolio/ <br>
-      <br>
-      ![ezgif com-optimize](https://github.com/user-attachments/assets/f7290d46-acd2-4e99-bba6-db52b19e34ba)
       <br>
       for more links explore repo's.
 
